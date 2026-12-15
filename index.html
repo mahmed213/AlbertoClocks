@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALBERTO - The Time Lab</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/enhancements.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<a href="#home" class="logo">
+<svg viewBox="0 0 70 70" fill="none">
+<path d="M7 58L34 7L63 58H48L34 32L21 58H7Z" stroke="#ff7046" stroke-width="4"/>
+<path d="M22 49L35 38L49 49" stroke="#f2eee4" stroke-width="3"/>
+<path d="M35 7V25" stroke="#ff7046" stroke-width="3"/>
+</svg>
+<div>
+<strong>ALBERTO</strong>
+<small>THE TIME LAB</small>
+</div>
+</a>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#lab">The Lab</a>
+<a href="#technology">Technology</a>
+<a href="#repair">Repair</a>
+<a href="#editions">Editions</a>
+<a href="#manifesto">Philosophy</a>
+<a href="#gallery">Gallery</a>
+<a href="#film">Film</a>
+<a href="#contact">Contact</a>
+<a href="#wallclock-shop">Wall Clocks</a>
+</nav>
+
+<button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+
+<button class="cart" onclick="showCart()">
+BAG <span id="count">00</span>
+</button>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+<div class="hero-copy">
+<div class="kicker">
+Independent timepiece design / 001
+</div>
+<h1>
+TIME<br>
+<span>REIMAGINED.</span>
+</h1>
+<p>
+Forget what a watch is supposed to look like.
+Enter a different dimension of design, precision
+and personal expression.
+</p>
+<a class="primary" href="#lab">
+Enter the time lab ↗️
+</a>
+<div class="hero-note">
+DESIGNED TO QUESTION THE ORDINARY — ALBERTO
+</div>
+</div>
+
+<div class="hero-art">
+<div class="orbit"></div>
+<div class="watch">
+<div class="strap top"></div>
+<div class="strap bottom"></div>
+<div class="watch-side"></div>
+<div class="bezel">
+<div class="face" id="heroFace">
+<div class="hands"></div>
+<div class="hands second"></div>
+<div class="pin"></div>
+<div class="face-label">
+AUTOMATIC • 01
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+<strong>
+Not another watch.<br>
+A different point of view.
+</strong>
+<p>
+We believe the future of watch design begins
+when you stop following the rules. ALBERTO
+explores form, function and the feeling of time.
+</p>
+</section>
+
+<!-- ABOUT US -->
+<section class="section info-section" id="about">
+  <div class="section-top">
+    <div>
+      <div class="kicker">About us</div>
+      <h2>Made for people<br>who value time.</h2>
+    </div>
+    <p>ALBERTO The Time Lab is an independent timepiece design brand based in Pakistan.</p>
+  </div>
+  <div class="info-grid three">
+    <article class="info-card">
+      <span class="info-number">01</span>
+      <h3>Who we are</h3>
+      <p>We explore form, function and the feeling of time through watches and wall clocks.</p>
+    </article>
+    <article class="info-card">
+      <span class="info-number">02</span>
+      <h3>What we believe</h3>
+      <p>Good design begins when you stop following the rules and start asking better questions.</p>
+    </article>
+    <article class="info-card">
+      <span class="info-number">03</span>
+      <h3>What we offer</h3>
+      <p>The Orbit, Solar and Nocturne editions, a watch gallery and a home clock collection.</p>
+    </article>
+  </div>
+</section>
+
+<!-- THE LAB -->
+<section class="section" id="lab">
+<div class="section-top">
+<div>
+<div class="kicker">01 / Interactive showcase</div>
+<h2>
+Meet your next<br>
+timepiece.
+</h2>
+</div>
+<p>
+Explore the details. Choose a finish.
+Discover a design that refuses to blend in.
+</p>
+</div>
+
+<div class="lab">
+<div class="lab-stage">
+<div class="watch" id="showcaseWatch">
+<div class="strap top"></div>
+<div class="strap bottom"></div>
+<div class="watch-side"></div>
+<div class="bezel">
+<div class="face" id="productFace">
+<div class="hands"></div>
+<div class="hands second"></div>
+<div class="pin"></div>
+<div class="face-label">
+ALBERTO • 01
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="lab-details">
+<div class="kicker">
+THE FIRST EXPERIMENT / A-01
+</div>
+<h3 id="productName">Orbit One</h3>
+<p id="productDescription">
+A sculptural interpretation of time.
+Deep midnight surfaces, architectural
+proportions and a precise orange accent
+make this the signature of the Time Lab.
+</p>
+<div class="price" id="productPrice">
+PKR 89,000
+</div>
+
+<div class="specs">
+<div class="spec">
+<small>DESIGN LANGUAGE</small>
+<strong>Architectural</strong>
+</div>
+<div class="spec">
+<small>CASE STYLE</small>
+<strong>Modern Round</strong>
+</div>
+<div class="spec">
+<small>COLLECTION</small>
+<strong>Experimental</strong>
+</div>
+<div class="spec">
+<small>IDENTITY</small>
+<strong>ALBERTO A-01</strong>
+</div>
+</div>
+
+<div class="variants">
+<button class="variant active" onclick="changeModel(0,this)">
+ORBIT
+</button>
+<button class="variant" onclick="changeModel(1,this)">
+SOLAR
+</button>
+<button class="variant" onclick="changeModel(2,this)">
+NOCTURNE
+</button>
+</div>
+
+<button class="add" onclick="addToBag()">
+ADD TO BAG ↗️
+</button>
+</div>
+</div>
+</section>
+
+<!-- TECHNOLOGY -->
+<section class="section info-section alt" id="technology">
+  <div class="section-top">
+    <div>
+      <div class="kicker">Technology</div>
+      <h2>What makes<br>time move.</h2>
+    </div>
+    <p>A simple guide to the parts that matter when you choose a timepiece.</p>
+  </div>
+  <div class="info-grid">
+    <article class="info-card">
+      <span class="info-number">01</span>
+      <h3>Automatic movement</h3>
+      <p>A rotor turns as your wrist moves and winds the mainspring, so no battery is needed.</p>
+    </article>
+    <article class="info-card">
+      <span class="info-number">02</span>
+      <h3>Quartz movement</h3>
+      <p>A battery drives a vibrating quartz crystal for accurate, low-maintenance timekeeping.</p>
+    </article>
+    <article class="info-card">
+      <span class="info-number">03</span>
+      <h3>Crystal glass</h3>
+      <p>Sapphire resists scratches very well. Mineral glass is a more affordable choice.</p>
+    </article>
+    <article class="info-card">
+      <span class="info-number">04</span>
+      <h3>Water resistance</h3>
+      <p>Check the rating on each model before it goes near water. Ratings are not a diving depth guarantee.</p>
+    </article>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h1>Luxury In Every Detail</h1>
+<div class="gallery-shell">
+<div class="gallery-grid">
+
+<!-- PICTURE 1 -->
+<article class="gallery-card">
+<div class="gallery-image-wrap">
+<img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1000&q=90" alt="Aurora Minimal Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 01</span>
+</div>
+<div class="gallery-info">
+<h2>Aurora Minimal</h2>
+<p class="gallery-price">PKR 42,000</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 2 -->
+<article class="gallery-card">
+<div class="gallery-image-wrap">
+<img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1000&q=90" alt="Midnight Classic Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 02</span>
+</div>
+<div class="gallery-info">
+<h2>Midnight Classic</h2>
+<p class="gallery-price">PKR 58,500</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 3 -->
+<article class="gallery-card">
+<div class="gallery-image-wrap">
+<img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=1000&q=90" alt="Golden Hour Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 03</span>
+</div>
+<div class="gallery-info">
+<h2>Golden Hour</h2>
+<p class="gallery-price">PKR 64,000</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 4 -->
+<article class="gallery-card">
+<div class="gallery-image-wrap">
+<img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1000&q=90" alt="Silver Horizon Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 04</span>
+</div>
+<div class="gallery-info">
+<h2>Silver Horizon</h2>
+<p class="gallery-price">PKR 49,900</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 5 -->
+<article class="gallery-card">
+<div class="gallery-image-wrap">
+<img src="https://image.stern.de/34539430/t/O7/v1/w960/r0/-/ole-mathiesen.jpg" alt="Heritage Leather Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 05</span>
+</div>
+<div class="gallery-info">
+<h2>Heritage Leather</h2>
+<p class="gallery-price">PKR 37,500</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 6 -->
+<article class="gallery-card">
+<div class="gallery-image-wrap">
+<img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=1000&q=90" alt="Urban Chronograph Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 06</span>
+</div>
+<div class="gallery-info">
+<h2>Urban Chronograph</h2>
+<p class="gallery-price">PKR 72,000</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 7 -->
+<article class="gallery-card">
+<div class="gallery-image-wrap">
+<img src="https://www.valkur.com.pe/cdn/shop/products/Lena-web-2.jpg?v=1623978365&width=800" alt="Rosewood Elegance Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 07</span>
+</div>
+<div class="gallery-info">
+<h2>Rosewood Elegance</h2>
+<p class="gallery-price">PKR 55,000</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 8 -->
+<article class="gallery-card">
+<div class="gallery-image-wrap">
+<img src="https://images-ai.app/cdn-cgi/image/f%3Dwebp%2Cw%3D640/landing/watch.png" alt="Ocean Blue Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 08</span>
+</div>
+<div class="gallery-info">
+<h2>Ocean Blue</h2>
+<p class="gallery-price">PKR 61,500</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 9 -->
+<article class="gallery-card" hidden>
+<div class="gallery-image-wrap">
+<img src="https://www.hartleywatches.com/cdn/shop/files/HERITAGE_ROSE-GOLD_BLACK-LEATHER_FLATLAY_-_web.jpg?v=1719974605&width=1200" alt="Sculpted Steel Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 09</span>
+</div>
+<div class="gallery-info">
+<h2>Sculpted Steel</h2>
+<p class="gallery-price">PKR 68,000</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 10 -->
+<article class="gallery-card" hidden>
+<div class="gallery-image-wrap">
+<img src="https://plykit.ai/images/product-studio/quiet-luxury-watch.png" alt="Vintage Moon Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 10</span>
+</div>
+<div class="gallery-info">
+<h2>Vintage Moon</h2>
+<p class="gallery-price">PKR 46,000</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 11 -->
+<article class="gallery-card" hidden>
+<div class="gallery-image-wrap">
+<img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&w=1000&q=90" alt="Royal Black Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 11</span>
+</div>
+<div class="gallery-info">
+<h2>Royal Black</h2>
+<p class="gallery-price">PKR 79,000</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 12 -->
+<article class="gallery-card" hidden>
+<div class="gallery-image-wrap">
+<img src="https://wristenvy.co.uk/cdn/shop/articles/luxury-watch-leather-strap-the-ultimate-guide-3074228.png?v=1764073077&width=1100" alt="Copper Edge Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 12</span>
+</div>
+<div class="gallery-info">
+<h2>Copper Edge</h2>
+<p class="gallery-price">PKR 52,500</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 13 -->
+<article class="gallery-card" hidden>
+<div class="gallery-image-wrap">
+<img src="https://www.sternglas.com/cdn/shop/collections/34_4_header.jpg?v=1538731634" alt="Arctic Silver Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 13</span>
+</div>
+<div class="gallery-info">
+<h2>Arctic Silver</h2>
+<p class="gallery-price">PKR 44,500</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 14 -->
+<article class="gallery-card" hidden>
+<div class="gallery-image-wrap">
+<img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=1000&q=90" alt="Monaco Gold Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 14</span>
+</div>
+<div class="gallery-info">
+<h2>Monaco Gold</h2>
+<p class="gallery-price">PKR 83,000</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+<!-- PICTURE 15 -->
+<article class="gallery-card" hidden>
+<div class="gallery-image-wrap">
+<img src="https://www.datocms-assets.com/142851/1726998275-daniel-wellington-still-life-08.webp?auto=compress%2Cformat&q=80&w=1280" alt="Nocturne Limited Watch" loading="lazy">
+<span class="gallery-number">ALBERTO / 15</span>
+</div>
+<div class="gallery-info">
+<h2>Nocturne Limited</h2>
+<p class="gallery-price">PKR 95,000</p>
+<button class="gallery-add" onclick="addGalleryToBag(this)">ADD TO BAG ↗️</button>
+</div>
+</article>
+
+</div>
+
+<button class="see-more-btn" id="seeMoreBtn" type="button" onclick="toggleGallery()" aria-expanded="false">
+SEE MORE — 7 MORE DESIGNS
+</button>
+</div>
+</section>
+
+<!-- WATCH FILM -->
+<section class="film" id="film">
+  <div class="film-heading">
+    <div class="kicker">The Time Lab film</div>
+    <h2>Watches in motion</h2>
+    <p>Orbit, Solar and Nocturne, each keeping its own character.</p>
+  </div>
+  <div class="film-frame">
+    <video id="watchVideo" controls muted loop playsinline preload="metadata" poster="assets/video/poster.jpg">
+      <source src="assets/video/alberto-watches.mp4" type="video/mp4">
+      Your browser does not support HTML video.
+    </video>
+  </div>
+</section>
+
+<section class="wallclock-shop" id="wallclock-shop">
+  <div class="wallclock-heading">
+    <span>ALBERTO HOME COLLECTION</span>
+    <h2>Luxury Hanging Clocks</h2>
+    <p>Beautiful wall clocks to make every moment special.</p>
+  </div>
+
+  <div class="wallclock-grid">
+    <div class="wallclock-card">
+      <img src="https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=600" alt="Modern wall clock">
+      <h3>classic Clock</h3>
+      <p>Rs. 8,500</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/43.jpg" alt="Decorative wall clock">
+      <h3>luxury gold Clock</h3>
+      <p>Rs. 12,000</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/44.jpg" alt="Interior wall clock">
+      <h3>Royal Decorative Clock</h3>
+      <p>Rs. 29,999</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/45.jpg" alt="Designer wall clock">
+      <h3>Designer Wall Clock</h3>
+      <p>Rs. 15,000</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/46.jpg" alt="Interior wall clock">
+      <h3>modern designer clock</h3>
+      <p>Rs. 9,500</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/47.jpg" alt="Interior wall clock">
+      <h3>vintage clock</h3>
+      <p>Rs. 6,999</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/48.jpg" alt="Interior wall clock">
+      <h3>modern vintage clock</h3>
+      <p>Rs. 10,500</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/49.jpg" alt="Interior wall clock">
+      <h3>unique clock</h3>
+      <p>Rs. 8,699</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/51.jpg" alt="Interior wall clock">
+      <h3>Old pendulum Clock</h3>
+      <p>Rs. 4,500</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/52.jpg" alt="Interior wall clock">
+      <h3>Elegant Clock</h3>
+      <p>Rs. 12,500</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/58.jpg" alt="Interior wall clock">
+      <h3>Antique table Clock</h3>
+      <p>Rs. 5,500</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+
+    <div class="wallclock-card">
+      <img src="assets/images/55.jpg" alt="Interior wall clock">
+      <h3>Premium designer Clock</h3>
+      <p>Rs. 9,500</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/57.jpg" alt="Interior wall clock">
+      <h3>painted Clock</h3>
+      <p>Rs. 7,500</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/53.jpg" alt="Interior wall clock">
+      <h3>Artistic wall Clock</h3>
+      <p>Rs. 10,899</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+
+    <div class="wallclock-card">
+      <img src="assets/images/54.jpg" alt="Interior wall clock">
+      <h3>classic Clock</h3>
+      <p>Rs. 8,700</p>
+      <button onclick="addWallClock(this)">ADD TO BAG</button>
+      <button class="buy" onclick="buyWallClock(this)">Buy Now</button>
+    </div>
+  </div>
+</section>
+
+<section class="clock-section" id="clock">
+  <div class="clock-container">
+    <p class="clock-subtitle">ALBERTO TIME COLLECTION</p>
+    <h2>Discover Time</h2>
+    <p class="clock-description">
+      Experience timeless elegance with Alberto luxury watches.
+    </p>
+    <div class="clock">
+      <div class="clock-face">
+        <span class="number n12">12</span>
+        <span class="number n3">3</span>
+        <span class="number n6">6</span>
+        <span class="number n9">9</span>
+        <div class="hand hour" id="hour"></div>
+        <div class="hand minute" id="minute"></div>
+        <div class="hand second" id="second"></div>
+        <div class="clock-center"></div>
+      </div>
+    </div>
+    <h3 id="digital-time">00:00:00</h3>
+    <p id="clock-date"></p>
+  </div>
+</section>
+
+<!-- EDITIONS -->
+<section class="section editions" id="editions">
+<div class="section-top">
+<div>
+<div class="kicker">02 / The design universe</div>
+<h2>Three different<br>ways to see time.</h2>
+</div>
+<p>
+Three design directions. One independent spirit.
+Discover the ALBERTO universe.
+</p>
+</div>
+
+<div class="edition-grid">
+<article class="edition">
+<div class="number">EDITION 001</div>
+<div class="ghost">01</div>
+<h3>Orbit</h3>
+<p>
+Precision meets geometry. A modern silhouette
+for people who think beyond the obvious.
+</p>
+</article>
+
+<article class="edition">
+<div class="number">EDITION 002</div>
+<div class="ghost">02</div>
+<h3>Solar</h3>
+<p>
+Warm tones, bold character and a striking
+presence inspired by light and movement.
+</p>
+</article>
+
+<article class="edition">
+<div class="number">EDITION 003</div>
+<div class="ghost">03</div>
+<h3>Nocturne</h3>
+<p>
+Quiet confidence. A dark visual language
+made for understated expression.
+</p>
+</article>
+</div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="manifesto" id="manifesto">
+<small>THE ALBERTO MANIFESTO</small>
+<h2>
+"Time doesn't define you.
+What you do with it does."
+</h2>
+<p>THINK DIFFERENTLY. LIVE INTENTIONALLY.</p>
+</section>
+
+<!-- REPAIR -->
+<section class="section info-section" id="repair">
+  <div class="section-top">
+    <div>
+      <div class="kicker">Repair service</div>
+      <h2>Keep your time<br>running.</h2>
+    </div>
+    <p>Tell us what is wrong with your watch or clock and request a repair.</p>
+  </div>
+  <div class="info-grid">
+    <article class="info-card">
+      <span class="info-number">01</span>
+      <h3>Battery replacement</h3>
+      <p>For quartz watches and wall clocks that have stopped or are running slow.</p>
+    </article>
+    <article class="info-card">
+      <span class="info-number">02</span>
+      <h3>Strap and bracelet</h3>
+      <p>Replacement and size adjustment for a comfortable fit.</p>
+    </article>
+    <article class="info-card">
+      <span class="info-number">03</span>
+      <h3>Glass replacement</h3>
+      <p>For cracked or badly scratched watch and clock glass.</p>
+    </article>
+    <article class="info-card">
+      <span class="info-number">04</span>
+      <h3>Movement servicing</h3>
+      <p>Inspection and cleaning when timekeeping is no longer accurate.</p>
+    </article>
+  </div>
+
+  <form class="repair-form row g-3" id="repairForm" novalidate>
+    <div class="col-md-4">
+      <label class="form-label" for="repairName">Your name</label>
+      <input class="form-control" id="repairName" type="text" placeholder="Full name">
+      <div class="invalid-feedback"></div>
+    </div>
+    <div class="col-md-4">
+      <label class="form-label" for="repairPhone">Mobile number</label>
+      <input class="form-control" id="repairPhone" type="tel" placeholder="03XX-XXXXXXX">
+      <div class="invalid-feedback"></div>
+    </div>
+    <div class="col-md-4">
+      <label class="form-label" for="repairService">Service</label>
+      <select class="form-select" id="repairService">
+        <option>Battery replacement</option>
+        <option>Strap and bracelet</option>
+        <option>Glass replacement</option>
+        <option>Movement servicing</option>
+      </select>
+    </div>
+    <div class="col-12">
+      <label class="form-label" for="repairProblem">Describe the problem</label>
+      <textarea class="form-control" id="repairProblem" rows="3" placeholder="Watch or clock model and what happened"></textarea>
+      <div class="invalid-feedback"></div>
+    </div>
+    <div class="col-12 text-center">
+      <button class="btn-accent" type="submit">Request repair</button>
+    </div>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h1>CONTACT</h1>
+<form class="contact-form" id="contactForm" novalidate>
+<div class="form-group">
+<label for="customerName">Your Name</label>
+<input id="customerName" type="text" placeholder="Full name" required>
+</div>
+
+<div class="form-group">
+<label for="customerEmail">Email Address</label>
+<input id="customerEmail" type="email" placeholder="Your Email" required>
+</div>
+
+<div class="form-group">
+<label for="customerSubject">Subject</label>
+<input id="customerSubject" type="text" placeholder="How can we help?" required>
+</div>
+
+<div class="form-group">
+<label for="customerMessage">Message</label>
+<textarea id="customerMessage" placeholder="Write your suggestion...." required></textarea>
+</div>
+
+<button class="contact-submit" type="submit">
+SUBMIT
+</button>
+</form>
+</section>
+
+<!-- Google Map Section -->
+<section class="map-section" id="location">
+    <h2>Our Location</h2>
+    <p>Visit Our Store</p>
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=Karachi,Pakistan&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+
+<!-- SHOPPING CART DRAWER STYLE -->
+
+<!-- FOOTER -->
+<footer>
+<div>
+<strong>ALBERTO</strong>
+<p>
+THE TIME LAB<br>
+Independent design. Unordinary time.
+</p>
+</div>
+
+<p>
+EXPLORE<br>
+<a href="#lab">The Lab</a><br>
+<a href="#editions">Editions</a><br>
+<a href="#manifesto">Our Philosophy</a>
+</p>
+
+<p>
+CONTACT<br>
+<a href="mailto:albertoclock@gmail.com">albertoclock@gmail.com</a><br>
+Pakistan
+</p>
+
+<p>
+©️ 2026 ALBERTO<br>
+ALL RIGHTS RESERVED
+</p>
+</footer>
+
+<div class="notice" id="notice" role="status"></div>
+
+<!-- CART DRAWER HTML -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="cart-drawer-head">
+    <h2>Your Bag <span id="cartItemCount">(0)</span></h2>
+    <button class="cart-close" type="button" onclick="closeCart()" aria-label="Close cart">&times;</button>
+  </div>
+
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">Your bag is empty.</div>
+  </div>
+
+  <div class="cart-drawer-foot">
+    <div class="cart-subtotal">
+      <span>Subtotal</span>
+      <span id="cartSubtotal">PKR 0</span>
+    </div>
+    <button class="cart-checkout" type="button" onclick="checkoutCart()">PROCEED TO CHECKOUT</button>
+    <button class="cart-continue" type="button" onclick="closeCart()">CONTINUE SHOPPING</button>
+  </div>
+</aside>
+
+
+<!-- CHECKOUT MODAL -->
+<div class="modal fade theme-modal" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+    <form class="modal-content" id="checkoutForm" novalidate>
+      <div class="modal-header">
+        <h2 class="modal-title" id="checkoutTitle">Checkout</h2>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <ul class="order-lines" id="checkoutSummary"></ul>
+        <div class="order-total"><span>Total</span><strong id="checkoutTotal"></strong></div>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label" for="orderName">Full name</label>
+            <input class="form-control" id="orderName" type="text" placeholder="Your full name" autocomplete="name">
+            <div class="invalid-feedback"></div>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="orderPhone">Mobile number</label>
+            <input class="form-control" id="orderPhone" type="tel" placeholder="03XX-XXXXXXX" autocomplete="tel">
+            <div class="invalid-feedback"></div>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="orderEmail">Email</label>
+            <input class="form-control" id="orderEmail" type="email" placeholder="you@example.com" autocomplete="email">
+            <div class="invalid-feedback"></div>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="orderCity">City</label>
+            <input class="form-control" id="orderCity" type="text" placeholder="Karachi" autocomplete="address-level2">
+            <div class="invalid-feedback"></div>
+          </div>
+          <div class="col-12">
+            <label class="form-label" for="orderAddress">Delivery address</label>
+            <textarea class="form-control" id="orderAddress" rows="2" placeholder="House, street, area" autocomplete="street-address"></textarea>
+            <div class="invalid-feedback"></div>
+          </div>
+        </div>
+        <p class="pay-note">Payment method: Cash on delivery</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-ghost" data-bs-dismiss="modal">Back</button>
+        <button type="submit" class="btn-accent">Place order</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ORDER SUCCESS MODAL -->
+<div class="modal fade theme-modal" id="successModal" tabindex="-1" aria-labelledby="successTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content text-center">
+      <div class="modal-body">
+        <svg class="success-tick" viewBox="0 0 80 80" aria-hidden="true">
+          <circle cx="40" cy="40" r="36"/><path d="M24 41l11 11 22-23"/>
+        </svg>
+        <h2 id="successTitle">Order successful!</h2>
+        <p>Thank you, <span id="successName"></span>.</p>
+        <p class="order-id">Order no. <strong id="successId"></strong></p>
+        <ul class="order-lines text-start" id="successSummary"></ul>
+        <div class="order-total"><span>Total (cash on delivery)</span><strong id="successTotal"></strong></div>
+        <button type="button" class="btn-accent w-100" data-bs-dismiss="modal">Continue shopping</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" type="button" aria-label="Back to top">&uarr;</button>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/enhancements.js"></script>
+</body>
+</html>
